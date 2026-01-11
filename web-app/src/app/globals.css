@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-black/60 backdrop-blur-md border border-white/5 transition-all duration-300;
+  }
+
+  .glass-panel:hover {
+    @apply border-white/20 bg-zinc-900/80 shadow-[0_0_40px_rgba(0, 255, 65, 0.03)];
+  }
+
+  .hidden-section {
+    @apply hidden;
+  }
+
+  .fade-in {
+    @apply animate-[fadeIn_0.6s_cubic-bezier(0.16, 1, 0.3, 1)_forwards];
+  }
+}
+
+:root {
+  --background: #050505;
+  --foreground: #ffffff;
+  --color-matrix: #00ff41;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  overflow-x: hidden;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
