@@ -1,0 +1,38 @@
+/*
+Theme Name: Cesar Ascanio Systems IA
+Theme URI: https://www.cesarascanio.rf.gd/
+Author: Cesar Ascanio
+Author URI: https://www.cesarascanio.rf.gd/
+Description: Tema personalizado para Cesar Ascanio Systems IA. Infraestructura, Código e IA.
+Version: 1.1.0
+License: MIGRATE-TO-WP
+Text Domain: cesar-system
+*/
+
+/* 
+ * Los estilos principales se manejan vía Tailwind CSS (CDN en functions.php).
+ * Agregamos reglas mínimas de compatibilidad WP aquí.
+ */
+
+.aligncenter {
+    display: block;
+    margin: 0 auto;
+}
+
+.alignright {
+    float: right;
+    margin-left: 1.5em;
+}
+
+.alignleft {
+    float: left;
+    margin-right: 1.5em;
+}
+
+.wp-caption {
+    border: 1px solid #ccc;
+    text-align: center;
+    background-color: #f3f3f3;
+    padding-top: 4px;
+    margin: 10px;
+}
