@@ -8,7 +8,8 @@
   }
 
   .glass-panel:hover {
-    @apply border-white/20 bg-zinc-900/80 shadow-[0_0_40px_rgba(0, 255, 65, 0.03)];
+    @apply border-white/20 bg-zinc-900/80;
+    box-shadow: 0 0 40px rgba(0, 255, 65, 0.03);
   }
 
   .hidden-section {

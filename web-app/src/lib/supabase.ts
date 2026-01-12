@@ -1,10 +1,10 @@
 import { createClient } from '@supabase/supabase-js';
 
-const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL || '';
-const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || '';
+const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL || 'https://placeholder.supabase.co';
+const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || 'placeholder-key';
 
-if (!supabaseUrl || !supabaseKey) {
-    console.warn('Supabase URLs are missing from environment variables.');
+if (!process.env.NEXT_PUBLIC_SUPABASE_URL) {
+    console.warn('Supabase URLs are missing. Using placeholders for build.');
 }
 
 export const supabase = createClient(supabaseUrl, supabaseKey);
