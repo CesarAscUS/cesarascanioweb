@@ -9,8 +9,13 @@ export default function About() {
                     <div className="relative group">
                         <div className="absolute -inset-1 bg-gradient-to-r from-[#00ff41] to-emerald-600 rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
                         <div className="relative glass-panel p-8 rounded-2xl bg-zinc-900 border border-zinc-800">
-                            <div className="h-64 w-full bg-zinc-800 rounded-lg flex items-center justify-center mb-6 overflow-hidden">
-                                <User className="w-24 h-24 text-gray-600" />
+                            <div className="relative h-96 w-full bg-zinc-800 rounded-lg flex items-center justify-center mb-6 overflow-hidden">
+                                <img
+                                    src="/images/cesar-ascanio.jpg"
+                                    alt="Cesar Ascanio"
+                                    className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
+                                />
+                                <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-60"></div>
                             </div>
                             <div className="flex flex-wrap gap-2 justify-center">
                                 <span className="bg-white/5 border border-white/10 text-gray-400 px-2 py-1 rounded text-[10px] uppercase font-bold">Full Stack Dev</span>
