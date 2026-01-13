@@ -22,11 +22,11 @@ export default function Services() {
 
                     <div className="glass-panel p-10 rounded-2xl group border-zinc-700 bg-zinc-900/40 relative overflow-hidden hover:border-[#00ff41]/50 transition-all">
                         <div className="absolute top-0 right-0 p-6 opacity-10 group-hover:opacity-20 transition-opacity">
-                            <Server className="w-32 h-32 text-emerald-500" />
+                            <Bot className="w-32 h-32 text-emerald-500" />
                         </div>
-                        <Cloud className="w-10 h-10 text-[#00ff41] mb-6" />
-                        <h3 className="text-xl font-bold mb-3 text-white">Hosting Enterprise</h3>
-                        <p className="text-gray-400 text-sm leading-relaxed">Servidores NVMe de alta velocidad con protección DDoS Cloudflare. Incluye correos corporativos y gestión de dominios.</p>
+                        <Cpu className="w-10 h-10 text-[#00ff41] mb-6" />
+                        <h3 className="text-xl font-bold mb-3 text-white">Consultoría & Estrategia</h3>
+                        <p className="text-gray-400 text-sm leading-relaxed">Analizamos tus procesos actuales y diseñamos un ecosistema de automatización que escala contigo, sin fricciones técnicas.</p>
                     </div>
 
                     <div className="glass-panel p-10 rounded-2xl group relative overflow-hidden bg-black/40 border border-white/5 hover:bg-zinc-900/60 transition-all">

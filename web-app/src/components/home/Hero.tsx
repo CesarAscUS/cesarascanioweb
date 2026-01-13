@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { Server, Lock, ShieldCheck, Database } from 'lucide-react';
+import { Bot, Lock, ShieldCheck, Database } from 'lucide-react';
 
 export default function Hero() {
     return (
@@ -26,18 +26,18 @@ export default function Hero() {
                 </p>
 
                 <div className="mt-12 flex flex-col sm:flex-row justify-center gap-4">
-                    <Link href="#hosting" className="bg-white text-black hover:bg-gray-200 px-8 py-4 rounded-lg font-bold transition-all flex items-center justify-center gap-2 shadow-[0_0_20px_rgba(255,255,255,0.1)]">
-                        <Server className="w-4 h-4" /> Ver Planes Hosting
+                    <Link href="#soluciones" className="bg-white text-black hover:bg-gray-200 px-8 py-4 rounded-lg font-bold transition-all flex items-center justify-center gap-2 shadow-[0_0_20px_rgba(255,255,255,0.1)]">
+                        <Database className="w-4 h-4" /> Ver Soluciones
                     </Link>
-                    <Link href="/login" className="glass-panel text-white px-8 py-4 rounded-lg font-bold transition-all flex items-center justify-center gap-2 hover:border-gray-500">
-                        Acceso Clientes
+                    <Link href="#contacto" className="glass-panel text-white px-8 py-4 rounded-lg font-bold transition-all flex items-center justify-center gap-2 hover:border-gray-500">
+                        Hablar con un Experto
                     </Link>
                 </div>
 
                 <div className="mt-16 flex flex-wrap justify-center gap-8 text-[10px] text-gray-600 font-mono uppercase tracking-widest">
-                    <span className="flex items-center gap-2"><Lock className="w-3 h-3 text-emerald-500" /> SSL Encrypted</span>
-                    <span className="flex items-center gap-2"><ShieldCheck className="w-3 h-3 text-emerald-500" /> ISO 27001 Certified</span>
-                    <span className="flex items-center gap-2"><Database className="w-3 h-3 text-emerald-500" /> 99.9% Uptime</span>
+                    <span className="flex items-center gap-2"><Lock className="w-3 h-3 text-[#00ff41]" /> Flujos Encriptados</span>
+                    <span className="flex items-center gap-2"><ShieldCheck className="w-3 h-3 text-[#00ff41]" /> Arquitectura Segura</span>
+                    <span className="flex items-center gap-2"><Bot className="w-3 h-3 text-[#00ff41]" /> 24/7 AI Autonomic</span>
                 </div>
             </div>
 

@@ -24,7 +24,6 @@ export default function Navbar() {
                     <div className="hidden md:flex items-center space-x-8">
                         <Link href="#soluciones" className="text-xs font-bold uppercase tracking-wider text-gray-400 hover:text-white transition-colors">Soluciones</Link>
                         <Link href="#sobre-mi" className="text-xs font-bold uppercase tracking-wider text-gray-400 hover:text-white transition-colors">Sobre Mí</Link>
-                        <Link href="#hosting" className="text-xs font-bold uppercase tracking-wider text-gray-400 hover:text-white transition-colors">Hosting</Link>
                         <Link href="#portafolio" className="text-xs font-bold uppercase tracking-wider text-gray-400 hover:text-white transition-colors">Portafolio</Link>
                         <Link href="#contacto" className="text-xs font-bold uppercase tracking-wider text-gray-400 hover:text-white transition-colors">Contacto</Link>
 
@@ -45,7 +44,6 @@ export default function Navbar() {
                 <div className="md:hidden absolute top-full left-0 w-full bg-black/95 backdrop-blur-xl border-b border-white/10 p-4 flex flex-col space-y-4 shadow-2xl h-screen">
                     <Link href="#soluciones" onClick={() => setIsOpen(false)} className="text-2xl font-bold text-white py-2 text-center">Soluciones</Link>
                     <Link href="#sobre-mi" onClick={() => setIsOpen(false)} className="text-2xl font-bold text-white py-2 text-center">Sobre Mí</Link>
-                    <Link href="#hosting" onClick={() => setIsOpen(false)} className="text-2xl font-bold text-white py-2 text-center">Hosting</Link>
                     <Link href="#portafolio" onClick={() => setIsOpen(false)} className="text-2xl font-bold text-white py-2 text-center">Portafolio</Link>
                     <Link href="#contacto" onClick={() => setIsOpen(false)} className="text-2xl font-bold text-white py-2 text-center">Contacto</Link>
                     <Link href="/login" onClick={() => setIsOpen(false)} className="flex items-center justify-center gap-2 bg-[#00ff41] text-black w-full py-4 rounded-lg font-bold uppercase text-lg mt-8">
